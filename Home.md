@@ -1,3 +1,1 @@
-Welcome to the som_intranet wiki!
-
-Does CamelCase work here for a NewPage?
+Backup of http://159.203.99.7/index.php
