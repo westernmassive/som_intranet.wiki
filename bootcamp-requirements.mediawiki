@@ -10,17 +10,46 @@
 ;Module
 :A single homework/video/podcast/document that when placed with like  modules, make up the contents of a series [[#Glossary:l|See Also, Lesson]]
 
-== Course Splash Screen ==
+== Course CrockPot/Learning Environment  ==
+[https://s3-us-west-2.amazonaws.com/schoolofmotionv2dev/Images/Bootcamp_CockPit-Orientation01.jpg View Wireframe] ''(change this)''
 
-[https://s3-us-west-2.amazonaws.com/schoolofmotionv2dev/Images/Bootcamp+Assets/Bootcamp_CockPit-Splash.jpg View Wireframe]
+The "CrockPot" is a nickname for a dark-themed learning environment, that contains all learning information and downloads for a particular course.
 
-The course splash screen is also referred to as the "welcome video". This is usually one of the very last things to get produced by the content team when creating a course.
+==== Individual Modules ====
 
-The student sees the splash screen the first time they ''ever'' log in to a bootcamp.  It is a large intro video to the course. The video takes over the screen (they can close out of it if they choose).  This video is the first module on the first [[project]], usually referred to as "Welcome".
+Individual Modules are a single homework/video/podcast/document that when placed with like  modules, make up the contents of a series. An Indivudual Module that stands by itself (is not part of a larger course) is referred to as a Lesson. These terms could be used interchangeably.
 
-If the student wants to see the intro video again (lets say they closed out of it by accident or want to rewatch it), it is still easily available because it has become the very first module, in the bootcamp navigation.
+=====Title Bar=====
+* For LESSONS, the title bar on the top right of the learning environment should display the name of the Lesson.
+* For Individual Modules that are part of a series/bootcamp, follow the Title Bar rule of a series or /bootcamp.
 
-== Course Menu Tab ==
+=====Lesson Tab=====
+* contains title, description, [[Glossary#L|Learning Goals]], and a [[Glossary#P|project file]]
+* If the description and learning goals are too long, the left side should scroll down as necessary.
+* A student is checking their progress off as they complete individual learning goals within the module.
+
+=====[[Glossary#C|Content Display Area]]=====
+* The content display area can display a video, podcast, or PDF of an individual module.
+* Video should display a Wistia video
+* Podcast should always display the same "PODCAST" artwork, and have an mp3 player on the bottom that the student can engage with
+* a PDF indicates that there is a homework brief, but no media (for this module, there is no video lesson or audio). The PDF (or multiple PDF's) would be available via Project File button.
+
+=====[[Glossary#N|Navigation Thumbnails]]=====
+* The thumbnails should show related lessons. Lessons are "related" based on category and tags chosen in the [[page builder]]
+
+=====[[Glossary#N|Resources]] Tab=====
+*Contains text description, links to
+
+==== Bootcamps and Series ====
+
+=====Lesson Tab=====
+* Displays "series" name, and number of modules. For examples "Day 12 3/10" indicates the student is on the Day 12 series, and they are on the third module of 10 modules for this day.
+** The lesson tab displays the first module within that series.
+
+=====[[Glossary#N|Navigation Thumbnails]]=====
+* The thumbnails should show the next module within the series. A small triangle with a number on it indicates to the student what video is coming up next.
+
+===== Course Menu Tab =====
 
 [https://s3-us-west-2.amazonaws.com/schoolofmotionv2dev/Images/Bootcamp+Assets/Bootcamp_CockPit-MenuNav.jpg View Wireframe]
 
@@ -28,9 +57,8 @@ If the student wants to see the intro video again (lets say they closed out of i
 
 When the student arrives at a bootcamp, the existance of several different projects and modules could make it difficult for the student to navigate through the course. Therefore, a multi-project course (bootcamp) needs an additional navigation tool which should be in the form of an additional menu.
 
-*Menu Includes
-**All of the different projects within a bootcamp, and all of the projects individual series
-**Links to the [[Homework Portal]], [[Private Facebook Group]], and a way for students to [[ta-contact|contact a teaching assistant]].
+======Menu======
+The menu inclues all of the different projects within a bootcamp, and all of the projects individual series. On the top of the menu, there are links to the [[Homework Portal]], [[Private Facebook Group]], and a way for students to [[ta-contact|contact a teaching assistant]].
 
 *Display for current students
 **The menu items display '''as the session progresses'''.
@@ -45,16 +73,12 @@ When the student arrives at a bootcamp, the existance of several different proje
 *Progress
 ** A student is checking their progress off as they complete individual [[Glossary#L|Learning Goals]] within the course modules. On the menu, a series has a check box only when ''all'' learning goals within that series have been marked completed by the student. A Project has a checkmark only when all series have been completed within the project.
 
-== Course CrockPot/Lesson Container ==
-[https://s3-us-west-2.amazonaws.com/schoolofmotionv2dev/Images/Bootcamp_CockPit-Orientation01.jpg View Wireframe]
+===== Course Splash Screen =====
 
-==== Bootcamps and Series ====
-*Lesson Tab
-** Displays "series" name, and number of modules. For examples "Day 12 3/10" indicates the student is on the Day 12 series, and they are on the third module of 10 modules for this day.
-** The lesson tab displays the first module within that series. The module contains a title, description, [[Glossary#L|Learning Goals]], and a [[Glossary#P|project file]]
-** If the description and learning goals are too long, the left side should scroll down as necessary.
+[https://s3-us-west-2.amazonaws.com/schoolofmotionv2dev/Images/Bootcamp+Assets/Bootcamp_CockPit-Splash.jpg View Wireframe]
 
-*[[Glossary#N|Navigation Thumbnails]]
-** The thumbnails should show the next module within the series. A small triangle indicates
-*Content Display Area
-**
+The course splash screen is also referred to as the "welcome video". This is usually one of the very last things to get produced by the content team when creating a course.
+
+The student sees the splash screen the first time they ''ever'' log in to a bootcamp.  It is a large intro video to the course. The video takes over the screen (they can close out of it if they choose).  This video is the first module on the first [[project]], usually referred to as "Welcome".
+
+If the student wants to see the intro video again (lets say they closed out of it by accident or want to rewatch it), it is still easily available because it has become the very first module, in the bootcamp navigation.

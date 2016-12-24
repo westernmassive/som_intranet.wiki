@@ -15,6 +15,10 @@
 
 ==C==
 
+;Content Display Area
+:The area in a Module/Lesson that displays the main content for that module.
+:This could be in the form of "VIDEO", "PODCAST", or "PDF"
+
 ;Critique
 :When a student submits homework, she is creating a new "critique" for the teaching assistant.
 :The teaching assistant makes comments, suggestions, or criticisms - drew
@@ -63,3 +67,8 @@
 
 ;Project File (source code/source work)
 : The project file is a downloadable file on a specific module/lesson that contains the source file for whatever the lesson is describing - most often a zip file containing After Effects project, images, and sound clips so that the student can recreate the project in the lesson. The student must be logged in to receive/download the project file.
+
+==R==
+
+;Resources
+:Information, sources, credits, sponsors or any other additional resources that belong to a lesson or module.
