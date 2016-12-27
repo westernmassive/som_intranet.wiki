@@ -1,3 +1,9 @@
 *navigation
 **[[bootcamp-requirements|course reqs]]
+**[[CourseWorkflow|Workflows]]
 **[[glossary|glossary]]
+**[[UserProfile|User Profile]]
+**[[Students|Student Administration]]
+**[[Sessions|Sessions]]
+**[[HomeworkSubmit|Homework and Critiques]]
+**[[Payments|Payment and Checkout]]

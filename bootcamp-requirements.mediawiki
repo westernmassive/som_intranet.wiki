@@ -3,15 +3,30 @@
 
 ;Bootcamp
 :A collection of related projects that are intended to be released in a linear order, with new content coming out on a daily or weekly basis and have teaching assistants, homework, and a defined start/end date.
-;Project
-:Collection of one or many Series that have something in common with each other and have a relationship with a specific Bootcamp
+:A bootcamp stands as its own course
+::Project
+:::Collection of one or many Chapters that have something in common with each other and have a relationship with a specific Bootcamp
+::Chapter
+:::A collection of one or more related modules that together create a chapter.
+:::A chapter must have a parent 'project' and ''does not'' stand on its own as a course.
+::Module
+:::A single homework/video/podcast/document that make up the contents of a chapter.
+:::Must have a parent 'series' or parent 'chapter' and does not stand on its own as a course.
 ;Series
-:Collection of one or more related modules that together create a series
-;Module
-:A single homework/video/podcast/document that when placed with like  modules, make up the contents of a series [[#Glossary:l|See Also, Lesson]]
+:Collection of one or more related modules that together create a series and does not have a parent project. New content could be released all at once, or on a release schedule. They may or may not have teaching assistants and homework, and may or may not have a defined start/end date.
+:A series stands on its own as a course.
+::Module
+:::A single homework/video/podcast/document that make up the contents of a series.
+:::Must have a parent 'series' or parent 'chapter' and ''does not'' stand on its own as a course.
+;Lesson
+:A single homework/video/podcast/document that does not have a Series or Project parent. May or may not have homework and teaching assistants. Has release dates, but not "start and stop" dates.
+:A Lesson stands on its own as a course.
 
 == Course CrockPot/Learning Environment  ==
-[https://s3-us-west-2.amazonaws.com/schoolofmotionv2dev/Images/Bootcamp_CockPit-Orientation01.jpg View Wireframe] ''(change this)''
+[https://s3-us-west-2.amazonaws.com/schoolofmotionv2dev/Images/Bootcamp_CockPit-Orientation01.jpg View Video Wireframe]
+[https://s3-us-west-2.amazonaws.com/schoolofmotionv2dev/Images/Bootcamp_CockPit_PDF.jpg View PDF Wireframe]
+[https://s3-us-west-2.amazonaws.com/schoolofmotionv2dev/Images/Bootcamp_CockPit_Podcast.jpg View Podcast Wireframe]
+
 
 The "CrockPot" is a nickname for a dark-themed learning environment, that contains all learning information and downloads for a particular course.
 
@@ -38,11 +53,13 @@ Individual Modules are a single homework/video/podcast/document that when placed
 * The thumbnails should show related lessons. Lessons are "related" based on category and tags chosen in the [[page builder]]
 
 =====[[Glossary#N|Resources]] Tab=====
-*Contains text description, links to
+[https://s3-us-west-2.amazonaws.com/schoolofmotionv2dev/Images/Bootcamp_CockPit-Orientation02B.jpg View Resources Wireframe]
+
+*Contains text description, extra assets, links to Youtube Videos
 
 ==== Bootcamps and Series ====
 
-=====Lesson Tab=====
+======Lesson Tab======
 * Displays "series" name, and number of modules. For examples "Day 12 3/10" indicates the student is on the Day 12 series, and they are on the third module of 10 modules for this day.
 ** The lesson tab displays the first module within that series.
 
@@ -51,27 +68,26 @@ Individual Modules are a single homework/video/podcast/document that when placed
 
 ===== Course Menu Tab =====
 
-[https://s3-us-west-2.amazonaws.com/schoolofmotionv2dev/Images/Bootcamp+Assets/Bootcamp_CockPit-MenuNav.jpg View Wireframe]
+[https://s3-us-west-2.amazonaws.com/schoolofmotionv2dev/Images/Bootcamp+Assets/Bootcamp_CockPit-MenuNav.jpg View Course Menu Wireframe]
 
 '''This is for bootcamps only'''
 
-When the student arrives at a bootcamp, the existance of several different projects and modules could make it difficult for the student to navigate through the course. Therefore, a multi-project course (bootcamp) needs an additional navigation tool which should be in the form of an additional menu.
+When the student arrives at a bootcamp, the existence of several different projects and modules could make it difficult for the student to navigate through the course. Therefore, a multi-project course (bootcamp) needs an additional navigation tool which should be in the form of an additional menu.
 
-======Menu======
-The menu inclues all of the different projects within a bootcamp, and all of the projects individual series. On the top of the menu, there are links to the [[Homework Portal]], [[Private Facebook Group]], and a way for students to [[ta-contact|contact a teaching assistant]].
+The menu includes all of the different projects within a bootcamp, and all of the projects individual Chapters. On the top of the menu, there are links to the [[Homework Portal]], [[Private Facebook Group]], and a way for students to [[ta-contact|contact a teaching assistant]].
 
 *Display for current students
 **The menu items display '''as the session progresses'''.
-***For example: On the first day of a new bootcamp session, the student's only see Welcome and Orientation Week. After Orientation Week, they will gain access to Project 1, Series 1
+***For example: On the first day of a new bootcamp session, the student's only see Welcome and Orientation Week. After Orientation Week, they will gain access to Project 1, Chapter 1
 **The menu Facebook icon links to the current session's Facebook group
 
 *Display for [[Glossary#A|Alumni]] or [[Glossary#I|Instant Access]] students
-** All Projects and Series are available
+** All Projects and Chapters are available
 ** The Facebook and Contact Teaching Assistant button are inactive
 ** The students can still visit their homework and homework of other students
 
 *Progress
-** A student is checking their progress off as they complete individual [[Glossary#L|Learning Goals]] within the course modules. On the menu, a series has a check box only when ''all'' learning goals within that series have been marked completed by the student. A Project has a checkmark only when all series have been completed within the project.
+** A student is checking their progress off as they complete individual [[Glossary#L|Learning Goals]] within the course modules. On the menu, a Chapters has a check box only when ''all'' learning goals within that Chapter has been marked completed by the student. A Project has a checkmark only when all chapters have been completed within the project.
 
 ===== Course Splash Screen =====
 

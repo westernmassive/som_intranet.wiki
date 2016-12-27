@@ -14,7 +14,9 @@
 :A collection of related projects that are intended to be released in a linear order, with new content coming out on a daily or weekly basis and have teaching assistants, homework, and a defined start/end date.
 
 ==C==
-
+::Chapter
+:::A collection of one or more related modules that together create a chapter.
+:::A chapter must have a parent 'project' and ''does not'' stand on its own as a course.
 ;Content Display Area
 :The area in a Module/Lesson that displays the main content for that module.
 :This could be in the form of "VIDEO", "PODCAST", or "PDF"
@@ -31,7 +33,8 @@
 ==S==
 
 ;Series
-:Collection of one or more related modules that together create a series
+:Collection of one or more related modules that together create a series and does not have a parent project. New content could be released all at once, or on a release schedule. They may or may not have teaching assistants and homework, and may or may not have a defined start/end date.
+:A series stands on its own as a course.
 ;Session
 : A defined time (start and stop date) that a course will be available to a specific student where they can access interactive features such as a private facebook group, teaching assistants, time-based content, emails, and course specific Q&A
 ; Splash Screen
@@ -43,12 +46,14 @@
 : Summary of items to be learned within a single module, the student can check these learning goals off as they go through the course in order to track their progress.
 
 ;Lesson
-: A [[#M|Module]] that stands on its own and is not part of a larger series. A lesson could contain any one of the following: homework/video/podcast/document
+:A single homework/video/podcast/document that does not have a Series or Project parent. May or may not have homework and teaching assistants. Has release dates, but not "start and stop" dates.
+:A Lesson stands on its own as a course.
 
 ==M==
 
-;Module
-:A single homework/video/podcast/document that when placed with like  modules, make up the contents of a series [[#Glossary:l|See Also, Lesson]]
+:Module
+::A single homework/video/podcast/document that make up the contents of a series.
+::Must have a parent 'series' or parent 'chapter' and ''does not'' stand on its own as a course.
 
 ==N==
 
