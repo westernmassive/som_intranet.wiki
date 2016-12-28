@@ -1,8 +1,70 @@
 == What is the Workflow Builder? ==
 
-The Workflow Builder  is an area in the admin where an administrator can control the release and build the structure of a course. Things that an admin can control in the workflow are:
+The Workflow Builder  is an area in the admin where an administrator can control the release and build the structure of a course. Things that an admin could control in the workflow are:
 
 *The amount of time (in days) between the release of each chapter ([[Bootcamp_Requirements|bootcamps]]) or [[Glossary#M|module]] (series) within a course.
 *The length of Orientation Week, Catchup Week, and Extended Critiques
 
-The Workflow Builder also should give the student access to emails written for each chapter. A link between [[Customer.io]] and the Course Workflow should allow the Admin to easily navigate back and forth between emails for a given chapter and the chapter's place in the timeline.
+* The content of the email body that goes out for a certain chapter.
+
+== Scheduling Rules: ==
+
+===Bootcamps===
+
+* Bootcamp Scheduling
+** A bootcamp refers to an entire course. Scheduling the start date of a bootcamp happens within the [[session-builder]]
+*Project Scheduling
+** A project is always scheduled to be released with the first Chapter in that project. Therefore, the admin schedules the Chapter, not the Project.
+
+*Chapter Scheduling
+** Chapters can be scheduled on specific days of the week.
+** Chapters vary in the amount of time it takes for them to be released. The most common amount of time is "one business day" or "5 business days" until the next chapter is released. The user should be able to choose when the next chapter starts (ie 'one week after last chapter, on a Monday').
+** Two Chapters in the same course could start on the same day as each other.
+** As the admin, I should be able to choose what time in the day the content opens for the students, so that (for example) This Week In Bootcamp does not become available to the students before 2:00pm.
+
+*Module Scheduling
+** In a bootcamp, the user cannot schedule an individual module. Modules in bootcamps are 'always' attached to the Chapter, and can't stand on their own.
+
+*Extended Critique Scheduling
+** Extended Critiques need to have a start and stop date that should be determined by the course workflow, not the session.
+** Extended Critiques are different than Chapters, because
+***They have a "stop" date
+***They do not effect the Menu (for example, the very last chapter in a bootcamp will be the last released content)
+***The end date determines when the Critique Portal closes for the students and TA's for the session.
+
+===Series===
+
+*Series Scheduling
+** A series refers to an entire course. Scheduling the start date of a Series happens withinn the [[session-builder]]
+
+*Module Scheduling
+**In a Series, Modules follow the same scheduling behavior as a Chapter.
+**Modules can be scheduled on specific days of the Week
+**Modules vary in the amount of time it takes for them to be released. The most common amount of time is "one business day" or "5 business days" until the next chapter is released. The user should be able to choose when the next chapter starts (ie 'one week after last chapter, on a Monday')
+** Two modules in the same course could start on the same day as each other.
+** As the admin, I should be able to choose what time in the day the content opens for the students.
+
+*Extended Critique Scheduling
+** Extended Critiques need to have a start and stop date that should be determined by the course workflow, not the session.
+** Extended Critiques are different than Modules, because
+***They have a "stop" date
+***They do not effect the Menu (for example, the very last chapter in a bootcamp will be the last released content)
+***The end date determines when the Critique Portal closes for the students and TA's for the session.
+
+
+===Lessons===
+*Lessons
+** A Lesson refers to an entire course. Scheduling the start date of a Lesson happens within the [[session-builder]].
+*Extended Critique Scheduling
+** Extended Critiques need to have a start and stop date that should be determined by the course workflow, not the session.
+** Extended Critiques are different than Lessons, because
+***They have a "stop" date
+***They do not effect the Menu (for example, the very last chapter in a bootcamp will be the last released content)
+***The end date determines when the Critique Portal closes for the students and TA's for the session.
+
+===Emails===
+
+====Email Template Branding====
+*Every Bootcamp has unique branding
+*All series have unified 'school of motion' branding
+*All lessons have unified 'school of motion' branding
