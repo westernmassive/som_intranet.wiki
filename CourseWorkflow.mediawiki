@@ -1,0 +1,8 @@
+== What is the Workflow Builder? ==
+
+The Workflow Builder  is an area in the admin where an administrator can control the release and build the structure of a course. Things that an admin can control in the workflow are:
+
+*The amount of time (in days) between the release of each chapter ([[Bootcamp_Requirements|bootcamps]]) or [[Glossary#M|module]] (series) within a course.
+*The length of Orientation Week, Catchup Week, and Extended Critiques
+
+The Workflow Builder also should give the student access to emails written for each chapter. A link between [[Customer.io]] and the Course Workflow should allow the Admin to easily navigate back and forth between emails for a given chapter and the chapter's place in the timeline.
